@@ -7,6 +7,7 @@
 #### Internals
 
 - Add include to fix `std::counting_semaphore` usage (#1333)
+- Fix possible crashes when user-provided matrix is non-metric.
 
 ## [v1.15.0] - 2026-03-12
 
